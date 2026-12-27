@@ -1,5 +1,7 @@
 # Hedge Fund NAV Pack
 
+> This project is **Episode 18: The split nobody booked** of [Alpha Analyst](https://alpha-analyst.github.io/#ep-hedge-fund-nav-pack), my portfolio told as a manga.
+
 A month-end NAV for a made-up long/short hedge fund, built in Excel. It goes from trades to NAV per unit, reconciles to a prime broker statement, and finds five planted breaks on the way.
 
 Everything here is fictional: the fund, investors, securities and broker statement. It is a practice project, not client work.
